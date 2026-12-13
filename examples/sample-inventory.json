@@ -1,0 +1,522 @@
+{
+ "components": [
+  {
+   "name": "לוח פיתוח ESP32 DevKit",
+   "category": "mcu",
+   "partNumber": "ESP32-WROOM-32",
+   "manufacturer": "",
+   "description": "בקר עם WiFi ובלוטות׳, לוגיקה 3.3V.",
+   "specs": [
+    {
+     "k": "מתח לוגי",
+     "v": "3.3V"
+    },
+    {
+     "k": "תקשורת",
+     "v": "WiFi, BLE"
+    },
+    {
+     "k": "פינים",
+     "v": "30"
+    }
+   ],
+   "quantity": 3,
+   "unit": "יח׳",
+   "location": "קופסה 1",
+   "minQty": 1,
+   "link": "",
+   "price": "",
+   "notes": "",
+   "image": "",
+   "id": "56pvi204s1m",
+   "source": "manual",
+   "createdAt": 1797204459514,
+   "updatedAt": 1797204459514
+  },
+  {
+   "name": "Arduino Nano",
+   "category": "mcu",
+   "partNumber": "ATmega328P",
+   "manufacturer": "",
+   "description": "בקר 5V קומפקטי, מתאים לבורד.",
+   "specs": [
+    {
+     "k": "מתח לוגי",
+     "v": "5V"
+    },
+    {
+     "k": "חיבור",
+     "v": "USB-C"
+    }
+   ],
+   "quantity": 2,
+   "unit": "יח׳",
+   "location": "קופסה 1",
+   "minQty": 0,
+   "link": "",
+   "price": "",
+   "notes": "",
+   "image": "",
+   "id": "hv7ty5r4s1m",
+   "source": "manual",
+   "createdAt": 1797204459514,
+   "updatedAt": 1797204459514
+  },
+  {
+   "name": "חיישן טמפרטורה ולחות",
+   "category": "sensor",
+   "partNumber": "DHT22",
+   "manufacturer": "",
+   "description": "מדידת טמפרטורה ולחות יחסית, פרוטוקול חד-חוטי.",
+   "specs": [
+    {
+     "k": "טווח",
+     "v": "-40 עד 80°C"
+    },
+    {
+     "k": "מתח",
+     "v": "3.3–5V"
+    }
+   ],
+   "quantity": 4,
+   "unit": "יח׳",
+   "location": "קופסה 2",
+   "minQty": 0,
+   "link": "",
+   "price": "",
+   "notes": "",
+   "image": "",
+   "id": "hxisnur4s1m",
+   "source": "manual",
+   "createdAt": 1797204459514,
+   "updatedAt": 1797204459514
+  },
+  {
+   "name": "חיישן מרחק אולטרסוני",
+   "category": "sensor",
+   "partNumber": "HC-SR04",
+   "manufacturer": "",
+   "description": "מדידת מרחק 2–400 ס״מ.",
+   "specs": [
+    {
+     "k": "מתח",
+     "v": "5V"
+    },
+    {
+     "k": "Echo",
+     "v": "פלט 5V"
+    }
+   ],
+   "quantity": 2,
+   "unit": "יח׳",
+   "location": "קופסה 2",
+   "minQty": 0,
+   "link": "",
+   "price": "",
+   "notes": "",
+   "image": "",
+   "id": "ajw8vv04s1m",
+   "source": "manual",
+   "createdAt": 1797204459514,
+   "updatedAt": 1797204459514
+  },
+  {
+   "name": "חיישן לחות קרקע קיבולי",
+   "category": "sensor",
+   "partNumber": "Capacitive v1.2",
+   "manufacturer": "",
+   "description": "מדידת לחות אדמה, פלט אנלוגי.",
+   "specs": [
+    {
+     "k": "מתח",
+     "v": "3.3–5.5V"
+    }
+   ],
+   "quantity": 1,
+   "unit": "יח׳",
+   "location": "קופסה 2",
+   "minQty": 2,
+   "link": "",
+   "price": "",
+   "notes": "",
+   "image": "",
+   "id": "ca6c3hc4s1m",
+   "source": "manual",
+   "createdAt": 1797204459514,
+   "updatedAt": 1797204459514
+  },
+  {
+   "name": "מודול ממסר ערוץ אחד",
+   "category": "module",
+   "partNumber": "SRD-05VDC",
+   "manufacturer": "",
+   "description": "מיתוג עומסים עד 10A.",
+   "specs": [
+    {
+     "k": "סליל",
+     "v": "5V"
+    },
+    {
+     "k": "טריגר",
+     "v": "Low"
+    }
+   ],
+   "quantity": 4,
+   "unit": "יח׳",
+   "location": "קופסה 3",
+   "minQty": 0,
+   "link": "",
+   "price": "",
+   "notes": "",
+   "image": "",
+   "id": "7iy68kr4s1m",
+   "source": "manual",
+   "createdAt": 1797204459514,
+   "updatedAt": 1797204459514
+  },
+  {
+   "name": "מסך OLED 0.96 אינץ׳",
+   "category": "display",
+   "partNumber": "SSD1306",
+   "manufacturer": "",
+   "description": "תצוגה מונוכרום 128×64 בתקשורת I2C.",
+   "specs": [
+    {
+     "k": "תקשורת",
+     "v": "I2C"
+    },
+    {
+     "k": "מתח",
+     "v": "3.3–5V"
+    }
+   ],
+   "quantity": 2,
+   "unit": "יח׳",
+   "location": "קופסה 3",
+   "minQty": 0,
+   "link": "",
+   "price": "",
+   "notes": "",
+   "image": "",
+   "id": "6255o7q4s1m",
+   "source": "manual",
+   "createdAt": 1797204459514,
+   "updatedAt": 1797204459514
+  },
+  {
+   "name": "טבעת לדים WS2812B",
+   "category": "display",
+   "partNumber": "WS2812B-16",
+   "manufacturer": "",
+   "description": "טבעת של 16 לדים מיעונים RGB.",
+   "specs": [
+    {
+     "k": "מתח",
+     "v": "5V"
+    },
+    {
+     "k": "לדים",
+     "v": "16"
+    }
+   ],
+   "quantity": 1,
+   "unit": "יח׳",
+   "location": "קופסה 3",
+   "minQty": 0,
+   "link": "",
+   "price": "",
+   "notes": "",
+   "image": "",
+   "id": "cxvaygs4s1m",
+   "source": "manual",
+   "createdAt": 1797204459514,
+   "updatedAt": 1797204459514
+  },
+  {
+   "name": "מנוע סרבו מיקרו",
+   "category": "motor",
+   "partNumber": "SG90",
+   "manufacturer": "",
+   "description": "סרבו 180° קטן לפרויקטים קלים.",
+   "specs": [
+    {
+     "k": "מתח",
+     "v": "4.8–6V"
+    },
+    {
+     "k": "מומנט",
+     "v": "1.8kg·cm"
+    }
+   ],
+   "quantity": 5,
+   "unit": "יח׳",
+   "location": "מגירה B",
+   "minQty": 0,
+   "link": "",
+   "price": "",
+   "notes": "",
+   "image": "",
+   "id": "81brz4e4s1m",
+   "source": "manual",
+   "createdAt": 1797204459514,
+   "updatedAt": 1797204459514
+  },
+  {
+   "name": "נגדים 220Ω",
+   "category": "passive",
+   "partNumber": "220R 1/4W",
+   "manufacturer": "",
+   "description": "נגדי הגבלת זרם ללדים.",
+   "specs": [
+    {
+     "k": "הספק",
+     "v": "0.25W"
+    }
+   ],
+   "quantity": 120,
+   "unit": "יח׳",
+   "location": "מגירה A",
+   "minQty": 20,
+   "link": "",
+   "price": "",
+   "notes": "",
+   "image": "",
+   "id": "tsjvegx4s1m",
+   "source": "manual",
+   "createdAt": 1797204459514,
+   "updatedAt": 1797204459514
+  },
+  {
+   "name": "נגדים 10kΩ",
+   "category": "passive",
+   "partNumber": "10K 1/4W",
+   "manufacturer": "",
+   "description": "Pull-up / Pull-down.",
+   "specs": [
+    {
+     "k": "הספק",
+     "v": "0.25W"
+    }
+   ],
+   "quantity": 80,
+   "unit": "יח׳",
+   "location": "מגירה A",
+   "minQty": 0,
+   "link": "",
+   "price": "",
+   "notes": "",
+   "image": "",
+   "id": "fb0rfwo4s1m",
+   "source": "manual",
+   "createdAt": 1797204459514,
+   "updatedAt": 1797204459514
+  },
+  {
+   "name": "טרנזיסטור MOSFET",
+   "category": "semi",
+   "partNumber": "IRLZ44N",
+   "manufacturer": "",
+   "description": "MOSFET בלוגיקה נמוכה למיתוג עומסים.",
+   "specs": [
+    {
+     "k": "Vds",
+     "v": "55V"
+    },
+    {
+     "k": "Id",
+     "v": "47A"
+    }
+   ],
+   "quantity": 6,
+   "unit": "יח׳",
+   "location": "מגירה A",
+   "minQty": 0,
+   "link": "",
+   "price": "",
+   "notes": "",
+   "image": "",
+   "id": "gimbj5n4s1m",
+   "source": "manual",
+   "createdAt": 1797204459514,
+   "updatedAt": 1797204459514
+  },
+  {
+   "name": "סוללת ליתיום 18650",
+   "category": "power",
+   "partNumber": "18650 3000mAh",
+   "manufacturer": "",
+   "description": "תא ליתיום-יון נטען.",
+   "specs": [
+    {
+     "k": "מתח",
+     "v": "3.7V"
+    },
+    {
+     "k": "קיבול",
+     "v": "3000mAh"
+    }
+   ],
+   "quantity": 2,
+   "unit": "יח׳",
+   "location": "מגירה C",
+   "minQty": 0,
+   "link": "",
+   "price": "",
+   "notes": "",
+   "image": "",
+   "id": "25u6j404s1m",
+   "source": "manual",
+   "createdAt": 1797204459514,
+   "updatedAt": 1797204459514
+  },
+  {
+   "name": "מטען ליתיום TP4056",
+   "category": "power",
+   "partNumber": "TP4056",
+   "manufacturer": "",
+   "description": "טעינת תא ליתיום יחיד מ-USB עם הגנה.",
+   "specs": [
+    {
+     "k": "זרם טעינה",
+     "v": "1A"
+    }
+   ],
+   "quantity": 3,
+   "unit": "יח׳",
+   "location": "מגירה C",
+   "minQty": 0,
+   "link": "",
+   "price": "",
+   "notes": "",
+   "image": "",
+   "id": "ohpx0y84s1m",
+   "source": "manual",
+   "createdAt": 1797204459514,
+   "updatedAt": 1797204459514
+  },
+  {
+   "name": "כבלי ג׳אמפר זכר-זכר",
+   "category": "connector",
+   "partNumber": "Dupont M-M 20cm",
+   "manufacturer": "",
+   "description": "חיבורים מהירים לבורד.",
+   "specs": [],
+   "quantity": 40,
+   "unit": "יח׳",
+   "location": "מגירה B",
+   "minQty": 0,
+   "link": "",
+   "price": "",
+   "notes": "",
+   "image": "",
+   "id": "hx8jinh4s1m",
+   "source": "manual",
+   "createdAt": 1797204459514,
+   "updatedAt": 1797204459514
+  },
+  {
+   "name": "מטריצה 830 נקודות",
+   "category": "connector",
+   "partNumber": "MB-102",
+   "manufacturer": "",
+   "description": "לוח ניסויים בלי הלחמה.",
+   "specs": [],
+   "quantity": 2,
+   "unit": "יח׳",
+   "location": "מגירה B",
+   "minQty": 0,
+   "link": "",
+   "price": "",
+   "notes": "",
+   "image": "",
+   "id": "uze26jc4s1m",
+   "source": "manual",
+   "createdAt": 1797204459514,
+   "updatedAt": 1797204459514
+  }
+ ],
+ "projects": [
+  {
+   "id": "vl0nfur4tc6",
+   "name": "השקיה חכמה לעציץ",
+   "description": "השקיה אוטומטית לעציץ: כשהאדמה יבשה מפעילים משאבה קטנה, ומציגים את רמת הלחות על מסך.",
+   "status": "plan",
+   "items": [
+    {
+     "componentId": "56pvi204s1m",
+     "qty": 1,
+     "role": "בקר ראשי + WiFi"
+    },
+    {
+     "componentId": "ca6c3hc4s1m",
+     "qty": 1,
+     "role": "מדידת לחות האדמה"
+    },
+    {
+     "componentId": "7iy68kr4s1m",
+     "qty": 1,
+     "role": "מיתוג המשאבה"
+    },
+    {
+     "componentId": "6255o7q4s1m",
+     "qty": 1,
+     "role": "תצוגת לחות ומצב"
+    },
+    {
+     "componentId": "hx8jinh4s1m",
+     "qty": 10,
+     "role": "חיווט"
+    }
+   ],
+   "missing": [
+    {
+     "name": "משאבת מים טבולה 5V",
+     "qty": 1,
+     "why": "הזרמת מים לעציץ",
+     "category": "motor",
+     "searchQuery": "mini submersible water pump 5V",
+     "id": "l103bec4sp1"
+    },
+    {
+     "name": "צינור סיליקון 6 מ״מ",
+     "qty": 1,
+     "why": "הובלת המים מהמיכל",
+     "category": "other",
+     "searchQuery": "silicone tube 6mm",
+     "id": "lo7eff94sp1"
+    }
+   ],
+   "adaptations": [
+    {
+     "title": "חיישן הלחות על ADC1 בלבד",
+     "detail": "ב-ESP32 פיני ADC2 לא עובדים כשה-WiFi פעיל. חבר את יציאת החיישן ל-GPIO32–39.",
+     "severity": "high"
+    },
+    {
+     "title": "ספק נפרד למשאבה",
+     "detail": "זרם ההתנעה של המשאבה עלול לאפס את הבקר. הזן אותה מ-5V חיצוני עם אדמה משותפת.",
+     "severity": "medium"
+    },
+    {
+     "title": "כיול החיישן",
+     "detail": "מדוד ערך באוויר ובכוס מים וקבע סף השקיה ביניהם.",
+     "severity": "low"
+    }
+   ],
+   "steps": [
+    "חיבור החיישן ל-GPIO34 וקריאת ערכים גולמיים",
+    "כיול ספי יבש/רטוב",
+    "חיבור הממסר והמשאבה לספק חיצוני",
+    "הצגת הנתונים על ה-OLED",
+    "הוספת התראה ב-WiFi"
+   ],
+   "summary": "ה-ESP32 קורא לחות קרקע מהחיישן הקיבולי, מפעיל משאבה דרך הממסר כשהאדמה יבשה, ומציג את המצב על מסך ה-OLED. אפשר להוסיף התראה לטלפון דרך WiFi.",
+   "prompt": "השקיה אוטומטית לעציץ: כשהאדמה יבשה מפעילים משאבה קטנה, ומציגים את רמת הלחות על מסך.",
+   "color": "#1F5F55",
+   "createdAt": 1797204461190,
+   "feasibility": "almost"
+  }
+ ],
+ "version": 1,
+ "updatedAt": 1797204461190
+}
