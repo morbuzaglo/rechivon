@@ -11,7 +11,7 @@
   <img src="https://img.shields.io/badge/Claude-Sonnet-C8794A?style=flat-square" alt="Claude Sonnet">
   <img src="https://img.shields.io/badge/PWA-offline%20ready-2F5D8A?style=flat-square" alt="PWA">
   <img src="https://img.shields.io/badge/build-none%20%C2%B7%20vanilla%20JS-5B4A8B?style=flat-square" alt="No build">
-  <img src="https://img.shields.io/badge/UI-%D7%A2%D7%91%D7%A8%D7%99%D7%AA%20RTL-5D7A26?style=flat-square" alt="Hebrew RTL">
+  <img src="https://img.shields.io/badge/UI-Hebrew%20RTL-5D7A26?style=flat-square" alt="Hebrew RTL">
   <img src="https://img.shields.io/badge/license-MIT-3A3F4B?style=flat-square" alt="MIT">
 </p>
 
@@ -233,7 +233,7 @@
 אפליקציה סטטית לגמרי: אין שרת משלה. הדפדפן מדבר ישירות עם ה-API של Anthropic ועם ה-API של GitHub.
 
 ```mermaid
-flowchart LR
+flowchart TB
     subgraph Browser["🌐 הדפדפן (PWA)"]
         UI["ממשק<br/>js/app.js"]
         DB[("IndexedDB<br/>מלאי + פרויקטים")]
