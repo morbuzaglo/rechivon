@@ -1,0 +1,1201 @@
+{
+ "version": 1,
+ "about": "פריטים שממתינים לכניסה לרכיבון. האפליקציה ממזגת כל פריט פעם אחת (לפי key).",
+ "items": [
+  {
+   "key": "ali-1124279323556474-1",
+   "mode": "backfill",
+   "orderId": "1124279323556474",
+   "orderDate": "2026-11-27",
+   "orderUrl": "https://www.aliexpress.com/p/order/detail.html?orderId=1124279323556474",
+   "component": {
+    "name": "מיקרופון דיגיטלי INMP441 (I2S)",
+    "category": "sensor",
+    "partNumber": "INMP441",
+    "manufacturer": "TDK InvenSense",
+    "description": "מודול מיקרופון MEMS כל-כיווני עם יציאה דיגיטלית I2S, מתחבר ישירות ל-ESP32. מתאים להקלטה וזיהוי קול.",
+    "specs": [
+     {
+      "k": "ממשק",
+      "v": "I2S, 24 ביט"
+     },
+     {
+      "k": "מתח",
+      "v": "1.8–3.3V"
+     },
+     {
+      "k": "SNR",
+      "v": "61 dBA"
+     },
+     {
+      "k": "רגישות",
+      "v": "‎-26 dBFS"
+     },
+     {
+      "k": "תגובת תדר",
+      "v": "60Hz–15kHz"
+     }
+    ],
+    "quantity": 3,
+    "unit": "יח׳",
+    "price": "₪55.54",
+    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sdf48ce59517648e3b34526b6c9b878b7J.jpg",
+    "datasheet": "https://invensense.tdk.com/digital/inmp441",
+    "notes": "",
+    "aliexpressTitle": "Omnidirectional INMP441 I2S M...",
+    "aliexpressVariant": "INMP441"
+   },
+   "aliases": [
+    "inmp441"
+   ]
+  },
+  {
+   "key": "ali-1124279323516474-1",
+   "mode": "backfill",
+   "orderId": "1124279323516474",
+   "orderDate": "2026-11-27",
+   "orderUrl": "https://www.aliexpress.com/p/order/detail.html?orderId=1124279323516474",
+   "component": {
+    "name": "מודול כרטיס Micro SD (Adafruit 4682)",
+    "category": "module",
+    "partNumber": "Adafruit 4682",
+    "manufacturer": "Adafruit",
+    "description": "לוח פריצה לכרטיס microSD בממשק SPI או SDIO. עובד ב-3.3V בלבד (בלי המרת רמות).",
+    "specs": [
+     {
+      "k": "ממשק",
+      "v": "SPI / SDIO"
+     },
+     {
+      "k": "מתח",
+      "v": "3.3V בלבד"
+     },
+     {
+      "k": "חיבור",
+      "v": "8 פינים, פסיעה 2.54"
+     }
+    ],
+    "quantity": 2,
+    "unit": "יח׳",
+    "price": "₪22.00",
+    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sea076aaa7cd7418381d28ca5c0b7089e5.jpg",
+    "datasheet": "https://learn.adafruit.com/adafruit-microsd-spi-sdio",
+    "notes": "",
+    "aliexpressTitle": "4682 Adafruit Micro SD SPI Or...",
+    "aliexpressVariant": "one size"
+   },
+   "aliases": [
+    "adafruit4682",
+    "4682"
+   ]
+  },
+  {
+   "key": "ali-1124279323536474-1",
+   "mode": "backfill",
+   "orderId": "1124279323536474",
+   "orderDate": "2026-11-27",
+   "orderUrl": "https://www.aliexpress.com/p/order/detail.html?orderId=1124279323536474",
+   "component": {
+    "name": "מטען סוללות ליתיום TP4056 (USB-C)",
+    "category": "power",
+    "partNumber": "TP4056",
+    "manufacturer": "NanJing Top Power",
+    "description": "מודול טעינה לתא ליתיום יחיד 3.7V עם כניסת USB-C, זרם טעינה עד 1A ונורות מצב.",
+    "specs": [
+     {
+      "k": "כניסה",
+      "v": "USB-C, 5V"
+     },
+     {
+      "k": "זרם טעינה",
+      "v": "עד 1A (נקבע בנגד)"
+     },
+     {
+      "k": "מתח סיום",
+      "v": "4.2V"
+     },
+     {
+      "k": "תאים",
+      "v": "ליתיום/Li-Po יחיד"
+     }
+    ],
+    "quantity": 10,
+    "unit": "יח׳",
+    "price": "₪8.68",
+    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S4eda3665af234decaeb91fd7c2aa4a16U.jpg",
+    "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20180424/C191323_1370BE5C4DD73DE4435E0781559DEFAC.pdf",
+    "notes": "",
+    "aliexpressTitle": "1-100PCS TP4056 Type-C 1A Lit...",
+    "aliexpressVariant": "10PCS"
+   },
+   "aliases": [
+    "tp4056"
+   ]
+  },
+  {
+   "key": "ali-1123643928366352-1",
+   "mode": "backfill",
+   "orderId": "1123643928366352",
+   "orderDate": "2026-11-04",
+   "orderUrl": "https://www.aliexpress.com/p/order/detail.html?orderId=1123643928366352",
+   "component": {
+    "name": "לוח פיתוח עם מסך מגע 4.3\" (ESP32-P4)",
+    "category": "display",
+    "partNumber": "JC4880P443C-I-W",
+    "manufacturer": "Guition",
+    "description": "לוח פיתוח עם מסך IPS קפסיטיבי 4.3 אינץ׳, מעבד ESP32-P4 ומודול ESP32-C6 ל-WiFi 6 ובלוטות׳. תומך מצלמה ורמקול.",
+    "specs": [
+     {
+      "k": "מסך",
+      "v": "4.3\", 480×800, IPS, מגע קפסיטיבי"
+     },
+     {
+      "k": "מעבד",
+      "v": "ESP32-P4"
+     },
+     {
+      "k": "אלחוטי",
+      "v": "ESP32-C6: WiFi 6, BLE 5"
+     },
+     {
+      "k": "דגם",
+      "v": "JC4880P443C-I-W"
+     }
+    ],
+    "quantity": 1,
+    "unit": "יח׳",
+    "price": "₪88.62",
+    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sc3abd1527b38476cb8321c30657814d4O.jpg",
+    "datasheet": "https://documentation.espressif.com/esp32-p4_datasheet_en.html",
+    "notes": "",
+    "aliexpressTitle": "לוח פיתוח מסך קפסיטיבי IPS בג...",
+    "aliexpressVariant": "JC4880P443C-I-W, Chi..."
+   },
+   "aliases": [
+    "jc4880p443",
+    "esp32p4"
+   ]
+  },
+  {
+   "key": "ali-1123318010546352-1",
+   "mode": "backfill",
+   "orderId": "1123318010546352",
+   "orderDate": "2026-10-18",
+   "orderUrl": "https://www.aliexpress.com/p/order/detail.html?orderId=1123318010546352",
+   "component": {
+    "name": "ESP32-C3 Super Mini",
+    "category": "mcu",
+    "partNumber": "ESP32-C3 Super Mini",
+    "manufacturer": "Espressif (שבב)",
+    "description": "לוח בקר זעיר עם ESP32-C3 (RISC-V), WiFi ובלוטות׳ 5, חיבור USB-C ואנטנה מובנית.",
+    "specs": [
+     {
+      "k": "מעבד",
+      "v": "RISC-V 160MHz"
+     },
+     {
+      "k": "אלחוטי",
+      "v": "WiFi 2.4GHz, BLE 5"
+     },
+     {
+      "k": "מתח לוגי",
+      "v": "3.3V"
+     },
+     {
+      "k": "חיבור",
+      "v": "USB-C"
+     },
+     {
+      "k": "אנטנה",
+      "v": "מובנית בלוח"
+     }
+    ],
+    "quantity": 5,
+    "unit": "יח׳",
+    "price": "₪34.68",
+    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sfb9816688b344925bc799631389c331cO.jpg",
+    "datasheet": "https://documentation.espressif.com/esp32-c3_datasheet_en.html",
+    "notes": "",
+    "aliexpressTitle": "ESP32 C3 Super Mini WiFi Blue...",
+    "aliexpressVariant": "onboard antenna"
+   },
+   "aliases": [
+    "esp32c3"
+   ]
+  },
+  {
+   "key": "ali-1122856017946474-1",
+   "mode": "backfill",
+   "orderId": "1122856017946474",
+   "orderDate": "2026-09-20",
+   "orderUrl": "https://www.aliexpress.com/p/order/detail.html?orderId=1122856017946474",
+   "component": {
+    "name": "מגבר שמע PAM8403 (שבב SOP16)",
+    "category": "semi",
+    "partNumber": "PAM8403DR",
+    "manufacturer": "Diodes Inc.",
+    "description": "שבב מגבר סטריאו Class-D ללא מסנן, עד 3W לערוץ, מוזן מ-5V.",
+    "specs": [
+     {
+      "k": "הספק",
+      "v": "3W × 2 ב-4Ω"
+     },
+     {
+      "k": "מתח",
+      "v": "2.5–5.5V"
+     },
+     {
+      "k": "מארז",
+      "v": "SOP-16"
+     }
+    ],
+    "quantity": 10,
+    "unit": "יח׳",
+    "price": "₪11.37",
+    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S4b23866122d04e898db97544b7809250O.jpg",
+    "datasheet": "https://www.diodes.com/products/analog/audio/part/PAM8403",
+    "notes": "",
+    "aliexpressTitle": "10PCS PAM8403DR SOP16 PAM84...",
+    "aliexpressVariant": null
+   },
+   "aliases": [
+    "pam8403"
+   ]
+  },
+  {
+   "key": "ali-1122218739686352-1",
+   "mode": "backfill",
+   "orderId": "1122218739686352",
+   "orderDate": "2026-08-16",
+   "orderUrl": "https://www.aliexpress.com/p/order/detail.html?orderId=1122218739686352",
+   "component": {
+    "name": "לוח פיתוח ESP32 38 פינים (CP2102, USB-C)",
+    "category": "mcu",
+    "partNumber": "ESP32-WROOM-32 38P",
+    "manufacturer": "Espressif (מודול)",
+    "description": "לוח פיתוח ESP32 עם מודול WROOM-32, ממיר USB CP2102 וחיבור USB-C, 38 פינים.",
+    "specs": [
+     {
+      "k": "מודול",
+      "v": "ESP32-WROOM-32"
+     },
+     {
+      "k": "פינים",
+      "v": "38"
+     },
+     {
+      "k": "ממיר USB",
+      "v": "CP2102"
+     },
+     {
+      "k": "חיבור",
+      "v": "USB-C"
+     },
+     {
+      "k": "מתח לוגי",
+      "v": "3.3V"
+     }
+    ],
+    "quantity": 2,
+    "unit": "יח׳",
+    "price": "₪26.84",
+    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S31bf12b1eb1147a8963c8badc92dc791T.jpg",
+    "datasheet": "https://documentation.espressif.com/esp32-wroom-32_datasheet_en.html",
+    "notes": "",
+    "aliexpressTitle": "לוח פיתוח ESP-32S ESP32 ESPWR...",
+    "aliexpressVariant": "38P CP2102 Type-C"
+   },
+   "aliases": [
+    "esp32",
+    "esp32s",
+    "wroom32"
+   ]
+  },
+  {
+   "key": "ali-1122218739666352-1",
+   "mode": "backfill",
+   "orderId": "1122218739666352",
+   "orderDate": "2026-08-16",
+   "orderUrl": "https://www.aliexpress.com/p/order/detail.html?orderId=1122218739666352",
+   "component": {
+    "name": "מדבקות NFC NTAG213",
+    "category": "module",
+    "partNumber": "NTAG213",
+    "manufacturer": "NXP (שבב)",
+    "description": "מדבקות NFC עגולות עם שבב NTAG213, נקראות בכל טלפון עם NFC.",
+    "specs": [
+     {
+      "k": "זיכרון",
+      "v": "144 בתים למשתמש"
+     },
+     {
+      "k": "תקן",
+      "v": "NFC Forum Type 2, ISO 14443A"
+     },
+     {
+      "k": "תדר",
+      "v": "13.56MHz"
+     }
+    ],
+    "quantity": 100,
+    "unit": "יח׳",
+    "price": "₪15.36",
+    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S5dde16ac00804393b5f6f99255edb832C.jpg",
+    "datasheet": "https://nxp.com/docs/en/data-sheet/NTAG213_215_216.pdf",
+    "notes": "",
+    "aliexpressTitle": "100 יחידות מדבקות NTAG213 NFC...",
+    "aliexpressVariant": "100PCS"
+   },
+   "aliases": [
+    "ntag213",
+    "ntag"
+   ]
+  },
+  {
+   "key": "ali-1121907707326352-1",
+   "mode": "backfill",
+   "orderId": "1121907707326352",
+   "orderDate": "2026-07-27",
+   "orderUrl": "https://www.aliexpress.com/p/order/detail.html?orderId=1121907707326352",
+   "component": {
+    "name": "לוח פיתוח ESP32 30 פינים עם לוח הרחבה/ספק",
+    "category": "mcu",
+    "partNumber": "ESP32-WROOM-32 30P",
+    "manufacturer": "Espressif (מודול)",
+    "description": "לוח פיתוח ESP32 עם 30 פינים, בגרסה שמגיעה עם לוח הרחבה וספק כוח.",
+    "specs": [
+     {
+      "k": "מודול",
+      "v": "ESP32-WROOM-32"
+     },
+     {
+      "k": "פינים",
+      "v": "30"
+     },
+     {
+      "k": "גרסה",
+      "v": "30P + PowerSupplyBoard"
+     },
+     {
+      "k": "מתח לוגי",
+      "v": "3.3V"
+     }
+    ],
+    "quantity": 5,
+    "unit": "יח׳",
+    "price": "₪30.51",
+    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S466e6b59a47a475783cac21d106bef81s.jpg",
+    "datasheet": "https://documentation.espressif.com/esp32-wroom-32_datasheet_en.html",
+    "notes": "",
+    "aliexpressTitle": "לוח פיתוח ESP-32 WIFI+Bluetooth 2 ב-...",
+    "aliexpressVariant": "30P PowerSupplyBoard, China Mainland"
+   },
+   "aliases": [
+    "esp32",
+    "wroom32"
+   ]
+  },
+  {
+   "key": "ali-1124612304076352-1",
+   "mode": "backfill",
+   "orderId": "1124612304076352",
+   "orderDate": "2026-12-13",
+   "orderUrl": "https://www.aliexpress.com/p/order/detail.html?orderId=1124612304076352",
+   "component": {
+    "name": "כרטיס זיכרון microSD 64GB",
+    "category": "other",
+    "partNumber": "microSD 64GB U3",
+    "manufacturer": "Somambulist",
+    "description": "כרטיס microSD בנפח 64GB, מהירות U3.",
+    "specs": [
+     {
+      "k": "נפח",
+      "v": "64GB"
+     },
+     {
+      "k": "מהירות",
+      "v": "U3"
+     }
+    ],
+    "quantity": 1,
+    "unit": "יח׳",
+    "price": "₪12.01",
+    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sc9f5faff956d4e47973e5a4d73d0113a8.jpg",
+    "datasheet": "",
+    "notes": "בדרך: אצל שליח מקומי מ-22.12, טרם נמסר.",
+    "aliexpressTitle": "Somambulist כרטיס במהירות גבו...",
+    "aliexpressVariant": "64GB U3"
+   },
+   "aliases": [
+    "microsd64",
+    "sd64"
+   ]
+  },
+  {
+   "key": "ali-1124612304116352-1",
+   "mode": "backfill",
+   "orderId": "1124612304116352",
+   "orderDate": "2026-12-13",
+   "orderUrl": "https://www.aliexpress.com/p/order/detail.html?orderId=1124612304116352",
+   "component": {
+    "name": "מתאם USB-C ל-HDMI 4K",
+    "category": "connector",
+    "partNumber": "USB-C to HDMI",
+    "manufacturer": "",
+    "description": "מתאם מ-USB-C ליציאת HDMI עם תמיכה ב-4K.",
+    "specs": [
+     {
+      "k": "כניסה",
+      "v": "USB-C (DisplayPort Alt Mode)"
+     },
+     {
+      "k": "יציאה",
+      "v": "HDMI, עד 4K"
+     }
+    ],
+    "quantity": 1,
+    "unit": "יח׳",
+    "price": "₪10.24",
+    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S5c7acae98310475abdbb69e8e7e8bca6p.jpg",
+    "datasheet": "",
+    "notes": "בדרך: אצל שליח מקומי מ-22.12, טרם נמסר.",
+    "aliexpressTitle": "מתאם מסוג C ל-HD, כבל מתאם 4K...",
+    "aliexpressVariant": "1pcs"
+   },
+   "aliases": [
+    "usbchdmi",
+    "typechdmi"
+   ]
+  },
+  {
+   "key": "ali-1124279323456474-1",
+   "mode": "backfill",
+   "orderId": "1124279323456474",
+   "orderDate": "2026-11-27",
+   "orderUrl": "https://www.aliexpress.com/p/order/detail.html?orderId=1124279323456474",
+   "component": {
+    "name": "סוללת Li-Po ‏3.7V ‏2000mAh (103450)",
+    "category": "power",
+    "partNumber": "103450",
+    "manufacturer": "",
+    "description": "סוללת ליתיום-פולימר נטענת בגודל 10×34×50 מ״מ.",
+    "specs": [
+     {
+      "k": "מתח",
+      "v": "3.7V"
+     },
+     {
+      "k": "קיבולת",
+      "v": "2000mAh"
+     },
+     {
+      "k": "מידות",
+      "v": "10×34×50 מ״מ"
+     }
+    ],
+    "quantity": 3,
+    "unit": "יח׳",
+    "price": "₪47.56",
+    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sbf6f41c55a574302a490d6de62f178dfu.jpg",
+    "datasheet": "",
+    "notes": "נשלחה 28.11, לא נמצא מייל מסירה.",
+    "aliexpressTitle": "103450 3.7V 2000mAh Li-Po Rec...",
+    "aliexpressVariant": "1PCS 103450, 3.7 V"
+   },
+   "aliases": [
+    "103450",
+    "lipo2000"
+   ]
+  },
+  {
+   "key": "ali-1124279323576474-1",
+   "mode": "backfill",
+   "orderId": "1124279323576474",
+   "orderDate": "2026-11-27",
+   "orderUrl": "https://www.aliexpress.com/p/order/detail.html?orderId=1124279323576474",
+   "component": {
+    "name": "כרטיס זיכרון SanDisk microSD 32GB",
+    "category": "other",
+    "partNumber": "SanDisk 32GB A1",
+    "manufacturer": "SanDisk",
+    "description": "כרטיס microSD בנפח 32GB, דירוג A1.",
+    "specs": [
+     {
+      "k": "נפח",
+      "v": "32GB"
+     },
+     {
+      "k": "דירוג",
+      "v": "A1"
+     }
+    ],
+    "quantity": 1,
+    "unit": "יח׳",
+    "price": "₪11.88",
+    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Se5f91afaa0784395a8786a748c381adan.jpg",
+    "datasheet": "",
+    "notes": "",
+    "aliexpressTitle": "SanDisk Micro SD Card 32GB 64...",
+    "aliexpressVariant": "32GB A1"
+   },
+   "aliases": [
+    "sandisk32",
+    "microsd32"
+   ]
+  },
+  {
+   "key": "ali-1122856018036474-1",
+   "mode": "backfill",
+   "orderId": "1122856018036474",
+   "orderDate": "2026-09-20",
+   "orderUrl": "https://www.aliexpress.com/p/order/detail.html?orderId=1122856018036474",
+   "component": {
+    "name": "רמקול 50 מ״מ ‏8Ω ‏2W",
+    "category": "module",
+    "partNumber": "50mm 8Ω 2W",
+    "manufacturer": "SOTAMIA",
+    "description": "רמקול קטן בקוטר 50 מ״מ, מתאים למגברים כמו PAM8403.",
+    "specs": [
+     {
+      "k": "קוטר",
+      "v": "50 מ״מ"
+     },
+     {
+      "k": "עכבה",
+      "v": "8Ω"
+     },
+     {
+      "k": "הספק",
+      "v": "2W"
+     }
+    ],
+    "quantity": 4,
+    "unit": "יח׳",
+    "price": "₪53.99",
+    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S6aa04ddfe1bb47bf99ab52a5f5289f677.jpg",
+    "datasheet": "",
+    "notes": "הוזמנו 2 חבילות של 2.",
+    "aliexpressTitle": "SOTAMIA 2Pcs 50MM Mini Portab...",
+    "aliexpressVariant": "50MM 8 Ohm 2W"
+   },
+   "aliases": [
+    "speaker50",
+    "רמקול"
+   ]
+  },
+  {
+   "key": "ali-1124279323496474-1",
+   "mode": "backfill",
+   "orderId": "1124279323496474",
+   "orderDate": "2026-11-27",
+   "orderUrl": "https://www.aliexpress.com/p/order/detail.html?orderId=1124279323496474",
+   "component": {
+    "name": "דיודת יישור 1N4007",
+    "category": "semi",
+    "partNumber": "1N4007",
+    "manufacturer": "",
+    "description": "דיודת יישור כללית 1A ‏1000V במארז DO-41.",
+    "specs": [
+     {
+      "k": "זרם",
+      "v": "1A"
+     },
+     {
+      "k": "מתח הפוך",
+      "v": "1000V"
+     },
+     {
+      "k": "מארז",
+      "v": "DO-41"
+     }
+    ],
+    "quantity": 50,
+    "unit": "יח׳",
+    "price": "₪7.59",
+    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S416ca2990dd444c790eb6ceb63ad2588v.jpg",
+    "datasheet": "https://www.vishay.com/en/product/88503",
+    "notes": "",
+    "aliexpressTitle": "50/100/200PCS Rectifier Schot...",
+    "aliexpressVariant": "50PCS-1N4007"
+   },
+   "aliases": [
+    "1n4007"
+   ]
+  },
+  {
+   "key": "ali-1122856017756474-1",
+   "mode": "backfill",
+   "orderId": "1122856017756474",
+   "orderDate": "2026-09-20",
+   "orderUrl": "https://www.aliexpress.com/p/order/detail.html?orderId=1122856017756474",
+   "component": {
+    "name": "קבל אלקטרוליטי מוצק 470µF ‏10V",
+    "category": "passive",
+    "partNumber": "470µF 10V 6×8",
+    "manufacturer": "",
+    "description": "קבל פולימר מוצק עם ESR נמוך, 6×8 מ״מ.",
+    "specs": [
+     {
+      "k": "קיבול",
+      "v": "470µF"
+     },
+     {
+      "k": "מתח",
+      "v": "10V"
+     },
+     {
+      "k": "מידות",
+      "v": "6×8 מ״מ"
+     }
+    ],
+    "quantity": 10,
+    "unit": "יח׳",
+    "price": "₪6.34",
+    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S009c6c301fd54a12b4123b1ac97c2f215.jpg",
+    "datasheet": "",
+    "notes": "",
+    "aliexpressTitle": "10PCS Solid Electrolytic Capa...",
+    "aliexpressVariant": "10V470UF 6x8mm"
+   },
+   "aliases": [
+    "470uf"
+   ]
+  },
+  {
+   "key": "ali-1122856017776474-1",
+   "mode": "backfill",
+   "orderId": "1122856017776474",
+   "orderDate": "2026-09-20",
+   "orderUrl": "https://www.aliexpress.com/p/order/detail.html?orderId=1122856017776474",
+   "component": {
+    "name": "ערכת קבלים קרמיים 960 יח׳ (בקופסה)",
+    "category": "passive",
+    "partNumber": "Ceramic kit 960",
+    "manufacturer": "",
+    "description": "ערכת קבלים קרמיים בערכים שונים, 960 יחידות בקופסת מיון.",
+    "specs": [
+     {
+      "k": "כמות",
+      "v": "960 יח׳"
+     },
+     {
+      "k": "אריזה",
+      "v": "קופסה"
+     }
+    ],
+    "quantity": 1,
+    "unit": "ערכה",
+    "price": "₪24.45",
+    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S6038857c024149f689ec9ab8682d87b7M.jpg",
+    "datasheet": "",
+    "notes": "",
+    "aliexpressTitle": "300pcs/960pcs Ceramic Capacit...",
+    "aliexpressVariant": "960pcs-with box"
+   },
+   "aliases": [
+    "ceramickit",
+    "קבליםקרמיים"
+   ]
+  },
+  {
+   "key": "ali-1122856017796474-1",
+   "mode": "backfill",
+   "orderId": "1122856017796474",
+   "orderDate": "2026-09-20",
+   "orderUrl": "https://www.aliexpress.com/p/order/detail.html?orderId=1122856017796474",
+   "component": {
+    "name": "ערכת קבלים קרמיים 300 יח׳",
+    "category": "passive",
+    "partNumber": "Ceramic kit 300",
+    "manufacturer": "",
+    "description": "ערכת קבלים קרמיים בערכים שונים, 300 יחידות בלי קופסה.",
+    "specs": [
+     {
+      "k": "כמות",
+      "v": "300 יח׳"
+     },
+     {
+      "k": "אריזה",
+      "v": "שקיות"
+     }
+    ],
+    "quantity": 1,
+    "unit": "ערכה",
+    "price": "₪8.67",
+    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S5e971e0af02d419baf12bac72e6ab47dw.jpg",
+    "datasheet": "",
+    "notes": "",
+    "aliexpressTitle": "300pcs/960pcs Ceramic Capacit...",
+    "aliexpressVariant": "300pcs-without box"
+   },
+   "aliases": [
+    "ceramickit",
+    "קבליםקרמיים"
+   ]
+  },
+  {
+   "key": "ali-1122856017856474-1",
+   "mode": "backfill",
+   "orderId": "1122856017856474",
+   "orderDate": "2026-09-20",
+   "orderUrl": "https://www.aliexpress.com/p/order/detail.html?orderId=1122856017856474",
+   "component": {
+    "name": "קבל CBB ‏100nF ‏100V (104J)",
+    "category": "passive",
+    "partNumber": "CBB 100V104J",
+    "manufacturer": "",
+    "description": "קבל פוליפרופילן מתכתי 0.1µF ‏100V בדיוק 5%.",
+    "specs": [
+     {
+      "k": "קיבול",
+      "v": "100nF (104)"
+     },
+     {
+      "k": "מתח",
+      "v": "100V"
+     },
+     {
+      "k": "דיוק",
+      "v": "±5% (J)"
+     }
+    ],
+    "quantity": 50,
+    "unit": "יח׳",
+    "price": "₪10.76",
+    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S7fdba084b0af483c922073268f9b622aX.png",
+    "datasheet": "",
+    "notes": "",
+    "aliexpressTitle": "50PCS 100V104J new CBB metall...",
+    "aliexpressVariant": null
+   },
+   "aliases": [
+    "104j",
+    "cbb"
+   ]
+  },
+  {
+   "key": "ali-1122856017926474-1",
+   "mode": "backfill",
+   "orderId": "1122856017926474",
+   "orderDate": "2026-09-20",
+   "orderUrl": "https://www.aliexpress.com/p/order/detail.html?orderId=1122856017926474",
+   "component": {
+    "name": "קבל פילם WIMA MKS2 ‏1µF ‏50V",
+    "category": "passive",
+    "partNumber": "WIMA MKS2 1µF 50V",
+    "manufacturer": "WIMA",
+    "description": "קבל פוליאסטר מתכתי איכותי, פסיעה 5 מ״מ. מתאים לאודיו.",
+    "specs": [
+     {
+      "k": "קיבול",
+      "v": "1µF"
+     },
+     {
+      "k": "מתח",
+      "v": "50V"
+     },
+     {
+      "k": "פסיעה",
+      "v": "5 מ״מ"
+     }
+    ],
+    "quantity": 4,
+    "unit": "יח׳",
+    "price": "₪27.90",
+    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S2b1bc952c9674b479a38e2b14672622fF.jpg",
+    "datasheet": "https://www.wima.de/en/our-product-range/metallized-capacitors/mks-2/",
+    "notes": "הוזמנו 2 חבילות של 2.",
+    "aliexpressTitle": "2Pcs WIMA RED MKS2 5MM Film C...",
+    "aliexpressVariant": "50V 1UF"
+   },
+   "aliases": [
+    "wima",
+    "mks2"
+   ]
+  },
+  {
+   "key": "ali-1122856018016474-1",
+   "mode": "backfill",
+   "orderId": "1122856018016474",
+   "orderDate": "2026-09-20",
+   "orderUrl": "https://www.aliexpress.com/p/order/detail.html?orderId=1122856018016474",
+   "component": {
+    "name": "טרימפוט 20KΩ",
+    "category": "passive",
+    "partNumber": "Trimpot 20K",
+    "manufacturer": "",
+    "description": "נגד משתנה לכיול על לוח.",
+    "specs": [
+     {
+      "k": "התנגדות",
+      "v": "20KΩ"
+     }
+    ],
+    "quantity": 20,
+    "unit": "יח׳",
+    "price": "₪11.12",
+    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S896e260e47e44faeb98c51a983d4a7140.jpg",
+    "datasheet": "",
+    "notes": "הוזמנו 2 חבילות של 10.",
+    "aliexpressTitle": "10PCS Trimpot Trimmer Potenti...",
+    "aliexpressVariant": "20K Ohm"
+   },
+   "aliases": [
+    "trimpot",
+    "203"
+   ]
+  },
+  {
+   "key": "ali-1122856018056474-1",
+   "mode": "backfill",
+   "orderId": "1122856018056474",
+   "orderDate": "2026-09-20",
+   "orderUrl": "https://www.aliexpress.com/p/order/detail.html?orderId=1122856018056474",
+   "component": {
+    "name": "פוטנציומטר WH148 ‏A10K",
+    "category": "passive",
+    "partNumber": "WH148 A10K",
+    "manufacturer": "",
+    "description": "פוטנציומטר סיבובי 3 פינים, עקומה לוגריתמית (A) ‏10KΩ.",
+    "specs": [
+     {
+      "k": "התנגדות",
+      "v": "10KΩ"
+     },
+     {
+      "k": "עקומה",
+      "v": "A (לוגריתמית)"
+     },
+     {
+      "k": "פינים",
+      "v": "3"
+     }
+    ],
+    "quantity": 5,
+    "unit": "יח׳",
+    "price": "₪10.60",
+    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S8804b314f7614442a92c111cec420efaA.jpg",
+    "datasheet": "",
+    "notes": "",
+    "aliexpressTitle": "5PCS WH148 Type Single 3-Pin...",
+    "aliexpressVariant": "A10K"
+   },
+   "aliases": [
+    "wh148",
+    "a10k"
+   ]
+  },
+  {
+   "key": "ali-1122856017836474-1",
+   "mode": "backfill",
+   "orderId": "1122856017836474",
+   "orderDate": "2026-09-20",
+   "orderUrl": "https://www.aliexpress.com/p/order/detail.html?orderId=1122856017836474",
+   "component": {
+    "name": "שבב CD40106BE (6 מהפכי שמיט)",
+    "category": "semi",
+    "partNumber": "CD40106BE",
+    "manufacturer": "Texas Instruments",
+    "description": "שש שערי NOT עם טריגר שמיט, CMOS, מארז DIP-14.",
+    "specs": [
+     {
+      "k": "פונקציה",
+      "v": "6 × Schmitt-trigger inverter"
+     },
+     {
+      "k": "מתח",
+      "v": "3–18V"
+     },
+     {
+      "k": "מארז",
+      "v": "DIP-14"
+     }
+    ],
+    "quantity": 10,
+    "unit": "יח׳",
+    "price": "₪7.47",
+    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S9b90d722cb42407aa7eeeb5200ca62d1M.jpg",
+    "datasheet": "https://www.ti.com/product/CD40106B",
+    "notes": "",
+    "aliexpressTitle": "(10pcs) CD40106BE DIP-14 CD40...",
+    "aliexpressVariant": null
+   },
+   "aliases": [
+    "cd40106"
+   ]
+  },
+  {
+   "key": "ali-1124612304096352-1",
+   "mode": "backfill",
+   "orderId": "1124612304096352",
+   "orderDate": "2026-12-13",
+   "orderUrl": "https://www.aliexpress.com/p/order/detail.html?orderId=1124612304096352",
+   "component": {
+    "name": "מתגי מקלדת מכנית כחולים",
+    "category": "other",
+    "partNumber": "Mechanical switch Blue",
+    "manufacturer": "",
+    "description": "מתגים מכניים למקלדת בגרסה כחולה (קליקי).",
+    "specs": [
+     {
+      "k": "סוג",
+      "v": "Blue, קליקי"
+     }
+    ],
+    "quantity": 20,
+    "unit": "יח׳",
+    "price": "₪8.51",
+    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S9bd10d9ae6564d5892351933ef706e13j.jpg",
+    "datasheet": "",
+    "notes": "בדרך: אצל שליח מקומי מ-22.12, טרם נמסר.",
+    "aliexpressTitle": "20-100 יחידות מתגי מקלדת מכני...",
+    "aliexpressVariant": "20pcs Blue"
+   },
+   "aliases": [
+    "blueswitch",
+    "מתגימקלדת"
+   ]
+  },
+  {
+   "key": "ali-1124279323476474-1",
+   "mode": "backfill",
+   "orderId": "1124279323476474",
+   "orderDate": "2026-11-27",
+   "orderUrl": "https://www.aliexpress.com/p/order/detail.html?orderId=1124279323476474",
+   "component": {
+    "name": "מתג החלקה מיני SS12D",
+    "category": "connector",
+    "partNumber": "SS12D (mini slide)",
+    "manufacturer": "",
+    "description": "מתג החלקה קטן להרכבה על לוח.",
+    "specs": [
+     {
+      "k": "סוג",
+      "v": "החלקה, 3 פינים"
+     }
+    ],
+    "quantity": 20,
+    "unit": "יח׳",
+    "price": "₪7.09",
+    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S8c7a415757bc4ff4885717f10dcad1cfI.jpg",
+    "datasheet": "",
+    "notes": "",
+    "aliexpressTitle": "20PCS Mini Slide Switch SS12D...",
+    "aliexpressVariant": null
+   },
+   "aliases": [
+    "ss12d"
+   ]
+  },
+  {
+   "key": "ali-1122856017816474-1",
+   "mode": "backfill",
+   "orderId": "1122856017816474",
+   "orderDate": "2026-09-20",
+   "orderUrl": "https://www.aliexpress.com/p/order/detail.html?orderId=1122856017816474",
+   "component": {
+    "name": "מתג החלקה SS12D00 (ידית 5 מ״מ)",
+    "category": "connector",
+    "partNumber": "SS12D00 5mm",
+    "manufacturer": "",
+    "description": "מתג החלקה 1P2T עם ידית באורך 5 מ״מ.",
+    "specs": [
+     {
+      "k": "סוג",
+      "v": "SPDT, 3 פינים"
+     },
+     {
+      "k": "ידית",
+      "v": "5 מ״מ"
+     }
+    ],
+    "quantity": 20,
+    "unit": "יח׳",
+    "price": "₪4.41",
+    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S2732acb3b33d4e308f530c379459ca59M.jpg",
+    "datasheet": "",
+    "notes": "",
+    "aliexpressTitle": "20PCS SS12D00 Toggle Switch 2...",
+    "aliexpressVariant": "Handle length 5MM, 2..."
+   },
+   "aliases": [
+    "ss12d"
+   ]
+  },
+  {
+   "key": "ali-1122856017996474-1",
+   "mode": "backfill",
+   "orderId": "1122856017996474",
+   "orderDate": "2026-09-20",
+   "orderUrl": "https://www.aliexpress.com/p/order/detail.html?orderId=1122856017996474",
+   "component": {
+    "name": "מחבר בורג KF301-2P",
+    "category": "connector",
+    "partNumber": "KF301-2P",
+    "manufacturer": "",
+    "description": "מחבר בורג 2 פינים להלחמה על לוח, פסיעה 5.08 מ״מ.",
+    "specs": [
+     {
+      "k": "פינים",
+      "v": "2"
+     },
+     {
+      "k": "פסיעה",
+      "v": "5.08 מ״מ"
+     }
+    ],
+    "quantity": 60,
+    "unit": "יח׳",
+    "price": "₪29.48",
+    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sb8fe17a6382846738c774daaf341bc790.png",
+    "datasheet": "",
+    "notes": "הוזמנו 3 חבילות של 20.",
+    "aliexpressTitle": "20pcs KF301-2P 2 Pin Plug-in...",
+    "aliexpressVariant": null
+   },
+   "aliases": [
+    "kf301"
+   ]
+  },
+  {
+   "key": "ali-1122856017906474-1",
+   "mode": "backfill",
+   "orderId": "1122856017906474",
+   "orderDate": "2026-09-20",
+   "orderUrl": "https://www.aliexpress.com/p/order/detail.html?orderId=1122856017906474",
+   "component": {
+    "name": "משחת הלחמה/פלקס רוזין 100g",
+    "category": "tool",
+    "partNumber": "Rosin flux paste 100g",
+    "manufacturer": "",
+    "description": "משחת פלקס על בסיס רוזין להלחמה ותיקון.",
+    "specs": [
+     {
+      "k": "משקל",
+      "v": "100g"
+     }
+    ],
+    "quantity": 1,
+    "unit": "יח׳",
+    "price": "₪8.95",
+    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S8f9a1b55cebd42348ea7604a3d3e451d5.jpg",
+    "datasheet": "",
+    "notes": "",
+    "aliexpressTitle": "Solder Paste Rosin Flux 10g/3...",
+    "aliexpressVariant": "100g"
+   },
+   "aliases": [
+    "flux",
+    "פלקס"
+   ]
+  },
+  {
+   "key": "ali-1121907707306352-1",
+   "mode": "backfill",
+   "orderId": "1121907707306352",
+   "orderDate": "2026-07-27",
+   "orderUrl": "https://www.aliexpress.com/p/order/detail.html?orderId=1121907707306352",
+   "component": {
+    "name": "משטח הלחמה מסיליקון 45×30",
+    "category": "tool",
+    "partNumber": "S-160 45×30cm",
+    "manufacturer": "",
+    "description": "משטח סיליקון עמיד בחום, נגד הידבקות, לעבודה על השולחן.",
+    "specs": [
+     {
+      "k": "מידות",
+      "v": "45×30 ס״מ"
+     }
+    ],
+    "quantity": 1,
+    "unit": "יח׳",
+    "price": "₪36.29",
+    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sd89d25f2888443119a6499d90675f4af6.jpg",
+    "datasheet": "",
+    "notes": "",
+    "aliexpressTitle": "מזרנית סיליקון להידבקות אנטי-סטטית E...",
+    "aliexpressVariant": "S-160 45CMX30CM"
+   },
+   "aliases": [
+    "siliconemat",
+    "משטחסיליקון"
+   ]
+  },
+  {
+   "key": "ali-1121779427266352-1",
+   "mode": "backfill",
+   "orderId": "1121779427266352",
+   "orderDate": "2026-07-17",
+   "orderUrl": "https://www.aliexpress.com/p/order/detail.html?orderId=1121779427266352",
+   "component": {
+    "name": "תחנת הלחמה JCD 8586 ‏2 ב-1",
+    "category": "tool",
+    "partNumber": "JCD 8586",
+    "manufacturer": "JCD",
+    "description": "תחנת הלחמה ומפוח אוויר חם ביחידה אחת, עם צג.",
+    "specs": [
+     {
+      "k": "כוללת",
+      "v": "מלחם + מפוח אוויר חם"
+     },
+     {
+      "k": "ערכה",
+      "v": "KIT3"
+     },
+     {
+      "k": "מתח",
+      "v": "220V"
+     }
+    ],
+    "quantity": 1,
+    "unit": "יח׳",
+    "price": "₪182.42",
+    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sab03759fb7814bf6acb4f07e9a0db2cel.jpg",
+    "datasheet": "",
+    "notes": "",
+    "aliexpressTitle": "תחנת הלחמה JCD 2 ב-1 דגם 8586 עם צג...",
+    "aliexpressVariant": "8586 KIT3, 220V EU PLUG, China Mainl..."
+   },
+   "aliases": [
+    "8586",
+    "תחנתהלחמה"
+   ]
+  },
+  {
+   "key": "ali-1121779427286352-1",
+   "mode": "backfill",
+   "orderId": "1121779427286352",
+   "orderDate": "2026-07-17",
+   "orderUrl": "https://www.aliexpress.com/p/order/detail.html?orderId=1121779427286352",
+   "component": {
+    "name": "ערכת שרינק 650 יח׳ (שחור)",
+    "category": "tool",
+    "partNumber": "Heat shrink 650pcs",
+    "manufacturer": "",
+    "description": "ערכת צינורות מתכווצים בקטרים שונים, בקופסה.",
+    "specs": [
+     {
+      "k": "כמות",
+      "v": "650 יח׳"
+     },
+     {
+      "k": "צבע",
+      "v": "שחור"
+     }
+    ],
+    "quantity": 1,
+    "unit": "ערכה",
+    "price": "₪23.11",
+    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S04a0948021ca4f42931894296ba56b6fk.jpg",
+    "datasheet": "",
+    "notes": "",
+    "aliexpressTitle": "1300/650 צינור עמיד בחום צינור עמיד...",
+    "aliexpressVariant": "650PCS box Black"
+   },
+   "aliases": [
+    "heatshrink",
+    "שרינק"
+   ]
+  }
+ ]
+}

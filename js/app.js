@@ -20,7 +20,9 @@ const persist = () => { state.updatedAt = Date.now(); saveState(state); schedule
 const num = (v, d = 0) => { const n = parseInt(v, 10); return Number.isFinite(n) ? n : d; };
 
 function art(c, cls = '') {
-  return c.image ? `<img src="${c.image}" alt="" class="${cls}">` : illo(c.category);
+  if (!c.image) return illo(c.category);
+  if (!/^https?:/.test(c.image)) return `<img src="${c.image}" alt="" class="${cls}">`;
+  return `<img src="${esc(c.image)}" alt="" class="${cls}" loading="lazy" referrerpolicy="no-referrer" data-cat="${esc(c.category)}" onerror="window.rechivonImgFail&&window.rechivonImgFail(this)">`;
 }
 function stockBadge(c) {
   if (c.quantity <= 0) return `<span class="badge badge-out">אזל</span>`;
@@ -269,8 +271,9 @@ function viewComponent(id) {
           </dl>
           ${c.notes ? `<p class="desc" style="margin-top:12px">${esc(c.notes)}</p>` : ''}
           <div class="actions-row" style="margin-top:14px">
-            ${c.link ? `<a class="btn btn-soft btn-sm" href="${esc(c.link)}" target="_blank" rel="noopener">${I.cart} לעמוד המוצר</a>` : ''}
-            <a class="btn btn-ghost btn-sm" href="${dsUrl}" target="_blank" rel="noopener">${I.doc} חיפוש דאטה-שיט</a>
+            ${c.link && !(c.orders || []).some(o => o.url === c.link) ? `<a class="btn btn-soft btn-sm" href="${esc(c.link)}" target="_blank" rel="noopener">${I.cart} לעמוד המוצר</a>` : ''}
+            ${(c.orders || []).map(o => `<a class="btn btn-soft btn-sm" href="${esc(o.url)}" target="_blank" rel="noopener">${I.cart} הזמנה מ-${o.date ? new Date(o.date).toLocaleDateString('he-IL') : esc(String(o.id).slice(-6))}${o.qty ? ` (${o.qty})` : ''}</a>`).join('')}
+            ${c.datasheet ? `<a class="btn btn-ghost btn-sm" href="${esc(c.datasheet)}" target="_blank" rel="noopener">${I.doc} דאטה-שיט</a>` : `<a class="btn btn-ghost btn-sm" href="${dsUrl}" target="_blank" rel="noopener">${I.doc} חיפוש דאטה-שיט</a>`}
           </div>
         </div>
 
@@ -399,7 +402,7 @@ function openAddMenu() {
 }
 
 function emptyComponent() {
-  return { name: '', category: 'mcu', partNumber: '', manufacturer: '', description: '', specs: [], quantity: 1, unit: 'יח׳', location: '', minQty: 0, link: '', price: '', notes: '', image: '' };
+  return { name: '', category: 'mcu', partNumber: '', manufacturer: '', description: '', specs: [], quantity: 1, unit: 'יח׳', location: '', minQty: 0, link: '', datasheet: '', orders: [], price: '', notes: '', image: '' };
 }
 
 function openComponentForm(existing, { prefill = null, onSaved = null, title = null, source = 'manual' } = {}) {
@@ -430,6 +433,7 @@ function openComponentForm(existing, { prefill = null, onSaved = null, title = n
         <div class="field"><label for="f-price">מחיר</label><input class="input" id="f-price" value="${esc(c.price)}" placeholder="₪ / $"></div>
       </div>
       <div class="field"><label for="f-link">קישור לרכישה</label><input class="input ltr" id="f-link" type="url" value="${esc(c.link)}" placeholder="https://"></div>
+      <div class="field"><label for="f-ds">קישור לדאטה-שיט</label><input class="input ltr" id="f-ds" type="url" value="${esc(c.datasheet || '')}" placeholder="https://"></div>
       <div class="field"><label for="f-notes">הערות</label><textarea class="textarea" id="f-notes" rows="2" placeholder="פינים מולחמים? עובד ב-3.3V בלבד?">${esc(c.notes)}</textarea></div>
       <div class="sheet-actions"><button type="submit" class="btn btn-primary">${I.check} ${existing ? 'שמירה' : 'הוספה למלאי'}</button><button type="button" class="btn btn-ghost" data-close>ביטול</button></div>
     </form>`);
@@ -464,6 +468,7 @@ function openComponentForm(existing, { prefill = null, onSaved = null, title = n
       minQty: Math.max(0, num($('#f-min', s).value)),
       price: $('#f-price', s).value.trim(),
       link: $('#f-link', s).value.trim(),
+      datasheet: $('#f-ds', s).value.trim(),
       notes: $('#f-notes', s).value.trim(),
       specs: c.specs.filter(sp => sp.k.trim() || sp.v.trim()),
     };
@@ -1121,13 +1126,113 @@ async function syncFromCloud({ force = false } = {}) {
   }
 }
 
+
+// ================= inbox: רכיבים שממתינים לכניסה (data/inbox.json במאגר) =================
+// כל פריט נכנס פעם אחת (לפי key, שנשמר ב-state.importedKeys ומסונכרן ל-Gist).
+// mode 'backfill': הזמנה ישנה שאולי כבר הוזנה ידנית; אם יש התאמה, רק משלימים פרטים בלי לשנות כמות.
+// mode 'arrival': הזמנה שהגיעה עכשיו; אם יש התאמה ודאית, מוסיפים לכמות.
+const idHas = (c, orderId) => (c.orders || []).some(o => String(o.id) === String(orderId)) || String(c.link || '').includes(String(orderId));
+function inboxMatch(it) {
+  const pc = it.component || {};
+  const byOrder = state.components.find(c => idHas(c, it.orderId));
+  if (byOrder) return { kind: 'order', c: byOrder };
+  const pn = norm(pc.partNumber);
+  const exact = state.components.find(c => (pn && norm(c.partNumber) === pn) || norm(c.name) === norm(pc.name));
+  if (exact) return { kind: 'exact', c: exact };
+  const al = (it.aliases || []).map(norm).filter(a => a.length >= 3);
+  const maybe = state.components.filter(c => { const h = norm(c.name) + '|' + norm(c.partNumber); return al.some(a => h.includes(a)); });
+  if (maybe.length) return { kind: 'maybe', list: maybe };
+  return { kind: 'new' };
+}
+const inboxOrder = it => ({ id: it.orderId, url: it.orderUrl, date: it.orderDate || '', qty: it.component?.quantity || 0 });
+function fillMissing(c, pc, order) {
+  for (const k of ['image', 'description', 'partNumber', 'manufacturer', 'datasheet', 'price']) if (!c[k] && pc[k]) c[k] = pc[k];
+  const have = new Set((c.specs || []).map(s => norm(s.k)));
+  c.specs = [...(c.specs || []), ...(pc.specs || []).filter(s => !have.has(norm(s.k)))];
+  c.orders = c.orders || [];
+  if (order && !idHas(c, order.id)) c.orders.push(order);
+  if (!c.link && order?.url) c.link = order.url;
+  c.updatedAt = Date.now();
+}
+function newFromInbox(it) {
+  const { aliexpressTitle, aliexpressVariant, ...pc } = it.component || {};
+  const c = { ...emptyComponent(), ...pc, specs: (pc.specs || []).map(s => ({ k: s.k, v: s.v })), id: uid(), source: 'aliexpress', createdAt: Date.now(), updatedAt: Date.now() };
+  if (aliexpressTitle) c.notes = [c.notes, `בעליאקספרס: ${aliexpressTitle}${aliexpressVariant ? ` (${aliexpressVariant})` : ''}`].filter(Boolean).join('\n');
+  c.orders = [inboxOrder(it)];
+  c.link = c.link || it.orderUrl || '';
+  if (!CATEGORIES[c.category]) c.category = 'other';
+  return c;
+}
+function applyInboxItem(it, decision, target) {
+  if (decision === 'new') { state.components.unshift(newFromInbox(it)); return 'new'; }
+  if (decision === 'skip') return 'skip';
+  const already = idHas(target, it.orderId);
+  fillMissing(target, it.component || {}, inboxOrder(it));
+  if (decision === 'merge-add' && !already) target.quantity = (target.quantity || 0) + (it.component?.quantity || 0);
+  return 'merge';
+}
+let inboxBusy = false;
+async function checkInbox({ manual = false } = {}) {
+  if (inboxBusy) return; inboxBusy = true;
+  try {
+    const res = await fetch('data/inbox.json?t=' + Date.now(), { cache: 'no-store' });
+    if (!res.ok) { if (manual) toast('אין רכיבים שממתינים'); return; }
+    const data = await res.json();
+    const done = new Set(state.importedKeys || []);
+    const pending = (data.items || []).filter(it => it && it.key && it.component && !done.has(it.key));
+    if (!pending.length) { if (manual) toast('אין רכיבים חדשים לייבוא'); return; }
+    const plan = pending.map(it => ({ it, m: inboxMatch(it) }));
+    const sure = plan.filter(p => p.m.kind !== 'maybe');
+    const unsure = plan.filter(p => p.m.kind === 'maybe');
+    const counts = { new: 0, merge: 0 };
+    for (const { it, m } of sure) {
+      const r = m.kind === 'new' ? applyInboxItem(it, 'new')
+        : applyInboxItem(it, it.mode === 'arrival' && m.kind === 'exact' ? 'merge-add' : 'merge', m.c);
+      counts[r] = (counts[r] || 0) + 1;
+    }
+    if (sure.length) {
+      state.importedKeys = [...done, ...sure.map(p => p.it.key)];
+      persist(); route();
+      toast(`מעליאקספרס: נוספו ${counts.new} רכיבים${counts.merge ? `, הושלמו פרטים ל-${counts.merge} קיימים` : ''}`);
+    }
+    if (unsure.length) reviewInbox(unsure);
+  } catch (e) { if (manual) toast('לא הצלחתי לקרוא את רשימת הייבוא'); console.warn('inbox', e); }
+  finally { inboxBusy = false; }
+}
+function reviewInbox(unsure) {
+  const arrival = unsure.some(p => p.it.mode === 'arrival');
+  const s = openSheet(`${sheetHead('רכיבים מעליאקספרס שאולי כבר במלאי')}
+    <p class="muted" style="margin:0 0 12px;line-height:1.55">לכל רכיב בחר אם הוא חדש או אותו רכיב שכבר רשום. בחירה ברכיב קיים משלימה לו תמונה, מפרט, דאטה-שיט וקישור להזמנה${arrival ? ', ובהזמנות שהגיעו עכשיו גם מוסיפה לכמות' : ', בלי לשנות את הכמות שרשמת'}.</p>
+    <div class="form">${unsure.map((p, i) => { const pc = p.it.component; return `
+      <div class="field"><label>${esc(pc.name)} <span class="muted">× ${pc.quantity}</span></label>
+        <select class="input" data-i="${i}">
+          <option value="new">רכיב חדש</option>
+          ${p.m.list.map(c => `<option value="${esc(c.id)}">זהה ל: ${esc(c.name)} (${c.quantity})</option>`).join('')}
+          <option value="skip">לא להוסיף</option>
+        </select></div>`; }).join('')}
+      <div class="sheet-actions" style="position:static"><button class="btn btn-primary" id="apply">${I.check} עדכון המלאי</button><button class="btn btn-ghost" data-close>אחר כך</button></div>
+    </div>`);
+  rebindClose(s);
+  $('#apply', s).onclick = () => {
+    $$('select[data-i]', s).forEach(sel => {
+      const p = unsure[+sel.dataset.i], v = sel.value;
+      if (v === 'new' || v === 'skip') applyInboxItem(p.it, v);
+      else { const t = comp(v); if (t) applyInboxItem(p.it, p.it.mode === 'arrival' ? 'merge-add' : 'merge', t); }
+    });
+    state.importedKeys = [...(state.importedKeys || []), ...unsure.map(p => p.it.key)];
+    persist(); closeSheet(); route(); toast('המלאי עודכן');
+  };
+}
+
+window.rechivonImgFail = img => { img.outerHTML = illo(img.dataset.cat); };
+
 // ================= boot =================
 (async function boot() {
   const saved = await loadState();
   if (saved && Array.isArray(saved.components)) state = { version: 1, projects: [], ...saved };
   route();
   initStatus();
-  syncFromCloud();
-  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') syncFromCloud(); else if (syncCfg.enabled) flush(state); });
+  syncFromCloud().catch(() => {}).finally(() => checkInbox());
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') syncFromCloud().catch(() => {}).finally(() => checkInbox()); else if (syncCfg.enabled) flush(state); });
   if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
 })();
