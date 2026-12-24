@@ -1196,6 +1196,22 @@
     "heatshrink",
     "שרינק"
    ]
+  },
+  {
+   "key": "dup-2026-12-24-blue-switches",
+   "op": "merge-dup",
+   "keep": "rhkyy5r9st5",
+   "drop": "remu5p8afj4",
+   "dropQty": 20,
+   "note": "מתגי מקלדת כחולים: הרכיב שהוזן ב-13.12 והרכיב מהייבוא הם אותה הזמנה (1124612304096352)"
+  },
+  {
+   "key": "dup-2026-12-24-sandisk-32",
+   "op": "merge-dup",
+   "keep": "n3vli3jm9hw",
+   "drop": "3mjs8tdafj4",
+   "dropQty": 1,
+   "note": "כרטיס SanDisk 32GB: הרכיב שצולם ב-18.12 והרכיב מהייבוא הם אותו כרטיס (הזמנה 1124279323576474)"
   }
  ]
 }

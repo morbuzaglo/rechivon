@@ -1171,6 +1171,22 @@ function applyInboxItem(it, decision, target) {
   if (decision === 'merge-add' && !already) target.quantity = (target.quantity || 0) + (it.component?.quantity || 0);
   return 'merge';
 }
+// איחוד כפילות: משלים את הרכיב שנשאר מהכפול ומסיר את הכפול, רק אם הכפול לא נערך מאז שנוצר ולא משויך לפרויקט.
+// הכמות של הרכיב שנשאר לא משתנה.
+function applyMergeDup(op) {
+  const keep = comp(op.keep), drop = comp(op.drop);
+  if (!keep || !drop) return false;
+  const untouched = drop.updatedAt === drop.createdAt && (op.dropQty == null || drop.quantity === op.dropQty);
+  const inProject = state.projects.some(p => (p.items || []).some(i => i.componentId === drop.id));
+  if (!untouched || inProject) return false;
+  for (const o of drop.orders || []) fillMissing(keep, {}, o);
+  for (const k of ['image', 'partNumber', 'manufacturer', 'datasheet', 'price', 'description']) if (!keep[k] && drop[k]) keep[k] = drop[k];
+  if (op.keepPatch) for (const [k, v] of Object.entries(op.keepPatch)) if (!keep[k]) keep[k] = v;
+  if (drop.notes && !(keep.notes || '').includes(drop.notes)) keep.notes = [keep.notes, drop.notes].filter(Boolean).join('\n');
+  state.components.splice(state.components.indexOf(drop), 1);
+  keep.updatedAt = Date.now();
+  return true;
+}
 let inboxBusy = false;
 async function checkInbox({ manual = false } = {}) {
   if (inboxBusy) return; inboxBusy = true;
@@ -1179,7 +1195,16 @@ async function checkInbox({ manual = false } = {}) {
     if (!res.ok) { if (manual) toast('אין רכיבים שממתינים'); return; }
     const data = await res.json();
     const done = new Set(state.importedKeys || []);
-    const pending = (data.items || []).filter(it => it && it.key && it.component && !done.has(it.key));
+    const all = (data.items || []).filter(it => it && it.key && !done.has(it.key));
+    const ops = all.filter(it => it.op === 'merge-dup');
+    const pending = all.filter(it => it.component && !it.op);
+    if (ops.length) {
+      const n = ops.map(applyMergeDup).filter(Boolean).length;
+      state.importedKeys = [...done, ...ops.map(o => o.key)];
+      ops.forEach(o => done.add(o.key));
+      persist(); route();
+      if (n) toast(`אוחדו ${n} רכיבים כפולים`);
+    }
     if (!pending.length) { if (manual) toast('אין רכיבים חדשים לייבוא'); return; }
     const plan = pending.map(it => ({ it, m: inboxMatch(it) }));
     const sure = plan.filter(p => p.m.kind !== 'maybe');
